@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - listings.qmd
+    - map.qmd
+    - about.qmd
+    - contact.qmd
+
+website:
+  title: "Maryland Home Collective"
+  description: "A thoughtful, local approach to buying and selling homes across Maryland."
+  page-navigation: true
+  navbar:
+    background: light
+    foreground: "#172b3a"
+    title: "Maryland Home Collective"
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: listings.qmd
+        text: Listings
+      - href: map.qmd
+        text: Map
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+    right:
+      - text: "Let's talk"
+        href: contact.qmd
+  page-footer:
+    left: "© 2026 Maryland Home Collective"
+    right:
+      - text: "Serving communities across Maryland"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en
+    smooth-scroll: true
+    link-external-newwindow: true
+
+
+

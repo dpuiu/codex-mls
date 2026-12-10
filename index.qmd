@@ -1,0 +1,45 @@
+---
+title: "Find a place to call home"
+description: "A thoughtful, local approach to buying and selling homes across Maryland."
+page-layout: full
+---
+
+::: {.hero-panel}
+::: {.hero-content}
+<p class="eyebrow">LOCAL KNOWLEDGE. PERSONAL SERVICE.</p>
+
+# Your next chapter starts in Maryland.
+
+From the first conversation to closing day, make your move with clear guidance and a team that knows the neighborhoods you want to call home.
+
+[Explore available homes](listings.qmd){.btn .btn-primary .btn-lg}
+[Get in touch](contact.qmd){.btn .btn-outline-light .btn-lg .ms-sm-2}
+:::
+:::
+
+## A better move starts with the right partner
+
+Whether you are buying your first home, finding more room to grow, or preparing to sell, real estate decisions deserve time, care, and local insight. We help you understand your options and move forward with confidence.
+
+::: {.row .g-4}
+::: {.col-md-4}
+### Buying
+Get thoughtful guidance as you compare homes, navigate offers, and find the right fit for your next chapter.
+:::
+
+::: {.col-md-4}
+### Selling
+Prepare for the market with a clear plan, informed advice, and support from listing through closing.
+:::
+
+::: {.col-md-4}
+### Local insight
+Explore communities across Maryland with context on the details that make each place feel like home.
+:::
+:::
+
+## Rooted in Maryland
+
+Every move is personal. We take the time to understand what matters to you, share straightforward guidance, and make the process feel manageable from beginning to end.
+
+[Meet the team](about.qmd){.btn .btn-outline-primary}

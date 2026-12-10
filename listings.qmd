@@ -1,0 +1,16 @@
+---
+title: "Homes across Maryland"
+description: "Explore homes and learn how Maryland Home Collective can help with your next move."
+---
+
+## Find a home that feels right
+
+The right home is about more than a list of features. It is about finding a place that fits your everyday life, your priorities, and the plans you are making for the future.
+
+Our property collection is being prepared. In the meantime, tell us what you have in mind and we can start a conversation about your search.
+
+[Start a conversation](contact.qmd){.btn .btn-primary}
+
+## What are you looking for?
+
+Share the areas you have in mind, the features that matter most, and your preferred timing. We will help you think through the next steps.

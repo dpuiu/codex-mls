@@ -1,0 +1,35 @@
+---
+title: "A local partner for your next move"
+description: "Learn about Maryland Home Collective and our client-first approach to real estate across Maryland."
+---
+
+## Real estate, with people at the center
+
+Maryland Home Collective is built around a simple idea: a good real estate experience begins with listening. Your goals, your timing, and the way you want to live shape the plan we make together.
+
+We provide steady guidance through the decisions that come with buying or selling a home. That means clear communication, practical advice, and local perspective at every step.
+
+## A thoughtful process
+
+::: {.row .g-4}
+::: {.col-md-4}
+### Listen first
+We start by understanding what matters to you and what a successful move looks like.
+:::
+
+::: {.col-md-4}
+### Make a clear plan
+We talk through your options and lay out the next steps in a way that feels manageable.
+:::
+
+::: {.col-md-4}
+### Stay by your side
+From the early search or listing preparation through closing, you have a responsive partner along the way.
+:::
+:::
+
+## At home in Maryland
+
+Maryland's communities each have their own character, pace, and appeal. Our focus is helping you find the place and the home that make sense for your life.
+
+[Tell us what you are looking for](contact.qmd){.btn .btn-primary}

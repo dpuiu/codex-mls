@@ -1,0 +1,18 @@
+/.quarto/
+/_site/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+config/*.env
+!config/sheets.example.env
+credentials.json
+*-service-account*.json
+
+# Python and generated data artifacts
+__pycache__/
+*.py[cod]
+*.cache
+/data/*.json
+!/data/listings.example.json

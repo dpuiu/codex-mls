@@ -1,0 +1,10 @@
+---
+title: "Explore Maryland"
+description: "A map view for exploring Maryland Home Collective listings."
+---
+
+## Find homes by place
+
+The interactive property map will be available after the Google Sheet is connected and listing data is configured. There are no listings to display yet.
+
+[Explore the listings page](listings.qmd){.btn .btn-primary}
